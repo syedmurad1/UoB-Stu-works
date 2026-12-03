@@ -1,1 +1,38 @@
+# number=1
 
+# while number <= 7:
+#     print(number)
+#     number +=1
+
+# j = 0
+# for j in range (1,8,1):
+#     print("*"*j) 
+
+# numbers = [12, 75, 100, 150, 180, 145, 525, 50]
+
+# for num in numbers:
+#     if num > 500:
+#         break
+#     if num > 100:
+#         continue
+#     if num % 5 == 0:
+#         print(num)
+
+# number = 598762
+
+# reversed_number = int(str(number)[::-1])
+
+# print(reversed_number)
+
+# rows = 5
+
+# while rows > 0:
+#     for i in range(rows):
+#         print("*", end="")
+#     print()
+#     rows -= 1
+
+# number = int(input("Enter a number: "))
+
+# for i in range(1, 16):
+#     print(f"{number} x {i} = {number * i}")
