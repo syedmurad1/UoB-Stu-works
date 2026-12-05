@@ -4,7 +4,7 @@ Workbooks-Exercises-Practice
 - Update at least once a week
 - Have fun :)
 
-- Please update your work:
+- Please update your works:
 Ayush
 Aymen
 Andrei_Sidorenko
