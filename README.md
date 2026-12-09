@@ -5,10 +5,6 @@ Workbooks-Exercises-Practice
 - Have fun :)
 
 - Please update your work:
-Ayush
-Aymen
-Andrei_Sidorenko
-Zachary
 
 ...
 
